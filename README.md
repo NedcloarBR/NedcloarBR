@@ -3,7 +3,7 @@
 - 👑 Owner of [N-D-B](https://github.com/N-D-B-Project/) Discord Bot
 - 🔭 Actualy I'm working in my progression
 - 🌱 I'm trying to learn a little bit of everything
-- 🎓 Análise e Desenvolvimento de Sistemas - Fatec Senai Porto Alegre - 6° Semester
+- 🎓 Análise e Desenvolvimento de Sistemas - Fatec Senai Porto Alegre - Gratuated
 - 📚 Check out my [Study Repositories](https://github.com/NedcloarBR-Study)
 - 💼 Software Implementation Intern at [@Versotech](https://github.com/somosversotech/)
 - 👯 Help people in Open Source projects

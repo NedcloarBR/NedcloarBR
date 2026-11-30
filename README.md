@@ -9,11 +9,12 @@
 - 👯 Help people in Open Source projects
 - ⚡ What I like: Animes, Valorant, Study 
 
-### Status
+<!--### Status
 
 [<img height="80px" src="https://discord.c99.nl/widget/theme-6/330047048009252864.png" />](http://discord.gg/5CHARxbaRk)
 
 [![Spotify](https://spotify-nedcloarbr.vercel.app/api/spotify)](https://open.spotify.com/user/btzti5ckucqz0rqu1eq56vsjb)
+-->
 
 ### Contacts
 [<img align="center" alt="LinkedIn" width="52px" src="https://github.com/devicons/devicon/raw/master/icons/linkedin/linkedin-original.svg" />](https://www.linkedin.com/in/miguel-alexandre-uhlein-7979a71b0/)
@@ -84,4 +85,4 @@
 
 ![NedcloarBR's github stats](https://github-readme-stats.vercel.app/api?username=NedcloarBR&show_icons=true&theme=dark)
 ![NedcloarBR's most usage laguages](https://github-readme-stats.vercel.app/api/top-langs/?username=NedcloarBR&layout=compact&langs_count=8&theme=dark)
-[![NedcloarBR's WakaTime stats](https://github-readme-stats.vercel.app/api/wakatime?username=NedcloarBR&layout=compact&theme=dark)](https://wakatime.com/@NedcloarBR)
+<!--[![NedcloarBR's WakaTime stats](https://github-readme-stats.vercel.app/api/wakatime?username=NedcloarBR&layout=compact&theme=dark)](https://wakatime.com/@NedcloarBR)-->
